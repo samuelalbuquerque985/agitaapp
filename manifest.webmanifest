@@ -1,0 +1,12 @@
+{
+  "name": "AgitaAPP - Quadrilha Agitação",
+  "short_name": "AgitaAPP",
+  "description": "O ritmo da nossa quadrilha, na palma da mão!",
+  "start_url": "./",
+  "scope": "./",
+  "display": "standalone",
+  "orientation": "portrait",
+  "background_color": "#021208",
+  "theme_color": "#021208",
+  "lang": "pt-BR"
+}
