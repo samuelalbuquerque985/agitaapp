@@ -1,0 +1,35 @@
+AgitaAPP - Quadrilha Agitação
+==============================
+
+O QUE TEM NESTA PASTA
+- index.html .......... o app completo (um arquivo só)
+- manifest.webmanifest  dados do app (nome, cor, ícone)
+- sw.js ............... deixa o app abrir mesmo sem internet
+- icons/ .............. ícones do app (logo da quadrilha)
+
+COMO TRANSFORMAR EM APP NO CELULAR (caminho mais fácil, sem programar)
+1. No computador, abra https://app.netlify.com/drop
+2. Arraste esta pasta inteira para a página. O Netlify gera um link (https://...).
+3. No celular, abra esse link no Chrome.
+4. Toque nos três pontinhos e em "Instalar app" (ou "Adicionar à tela inicial").
+5. O AgitaAPP aparece na tela inicial com o logo da quadrilha, como um app normal.
+
+PRECISA DE UM ARQUIVO .APK (para mandar pelo WhatsApp ou colocar na Play Store)?
+1. Faça o passo 1 e 2 acima para ter o link.
+2. Abra https://www.pwabuilder.com, cole o link e toque em "Package for stores" > Android.
+3. Baixe o pacote e siga as instruções dele para gerar o .apk.
+(Para publicar na Play Store é preciso uma conta de desenvolvedor do Google.)
+
+MAPA DE FORMAÇÃO
+- 6 colunas, cada uma com sua cor, numeradas de 1 a 10 de cima (frente) para baixo.
+
+LOJA DA AGITAÇÃO
+- Aba "Loja" no menu de baixo. A diretoria cadastra produtos (foto, preço, tamanhos/cores, estoque),
+  define como pagar e acompanha os pedidos (aguardando pagamento, pago, entregue, cancelado).
+- Os brincantes escolhem o produto e fazem o pedido; veem em "Meus pedidos".
+
+IMPORTANTE ANTES DE USAR DE VERDADE
+- A senha da diretoria está escrita dentro de index.html (procure por ADMPW). Troque antes de publicar.
+- Os dados (cadastros, agenda, endereços) ficam salvos só no celular de cada pessoa.
+  Para a diretoria receber os dados de todo mundo é preciso um servidor (banco de dados).
+- A câmera ao vivo da Presença só funciona com o app aberto por um link https://.
