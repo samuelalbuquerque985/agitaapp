@@ -3,9 +3,9 @@ AgitaAPP - Quadrilha Agitação
 
 O QUE TEM NESTA PASTA
 - index.html .......... o app completo (um arquivo só)
-- manifest.webmanifest  dados do app (nome, cor, ícone)
+- manifest.json ....... dados do app (manifest.webmanifest é uma cópia)
 - sw.js ............... deixa o app abrir mesmo sem internet
-- icons/ .............. ícones do app (logo da quadrilha)
+- icon-*.png, favicon .. ícones do app (logo da quadrilha)
 
 COMO TRANSFORMAR EM APP NO CELULAR (caminho mais fácil, sem programar)
 1. No computador, abra https://app.netlify.com/drop
